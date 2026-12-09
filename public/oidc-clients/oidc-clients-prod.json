@@ -989,6 +989,18 @@
     ]
   },
   {
+    "id": "Super-Bowl-Tippspiel",
+    "redirectionUris": [
+      "https://superbowlchallenge.ntv-sport.de/"
+    ],
+    "scopes": [
+      "favorite_team",
+      "uid",
+      "api",
+      "nfl_complete"
+    ]
+  },
+  {
     "id": "T9MzWiXnGLCMqYj0x6tz9u2K",
     "redirectionUris": [
       "https://superbowlchallenge.co.uk"
