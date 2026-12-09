@@ -991,13 +991,17 @@
   {
     "id": "Super-Bowl-Tippspiel",
     "redirectionUris": [
-      "https://superbowlchallenge.ntv-sport.de/"
+      "https://superbowlchallenge.ntv-sport.de/",
+      "https://superbowlchallenge.ntv-sport.de"
     ],
     "scopes": [
       "favorite_team",
       "uid",
       "api",
-      "nfl_complete"
+      "nfl_complete",
+      "openid",
+      "email",
+      "profile"
     ]
   },
   {
